@@ -10,7 +10,7 @@
 
 ☆ I will draw in strawpages if u want! I rlly enjoy drawing!
 
-☆ Hyperfix on Phighting!! Faves are Venomshank, Umbrella, Darkheart, Valk, Dom, Sword, and basically everyone else...
+☆ Hyperfix on Phighting!! Faves are Venomshank, Umbrella, Firebrand, Valk, Dom, Illumina, and basically everyone else... I don't like Windforce rlly tho
 
 ☆ If u want any of my socials just ask on my strawpage/ata w ur user!
 
@@ -28,10 +28,10 @@ art by VerdesArt on twt
 
 ☆ Proship, Darkship, Loli/Shota/Koda, Zoophiles, anything abt incest, pedophilia, or animals is a no go.
 
-☆ Basic DNI ( Homophobes, sexists, racists, etc )
+☆ Basic / T.R.A.S.H. DNI ( Homophobes, sexists, racists, etc )
 
 ☆ If you publicly say sexual stuff in the safe servers, kids are there!
 
 # Thin Ice 𖦹
 
-☆ People under 16, don't int with me much beyond small talk... u can still sit w me too
+☆ People under 16, don't int with me much beyond small talk... u can still sit w me
